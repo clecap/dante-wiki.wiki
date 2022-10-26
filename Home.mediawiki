@@ -1,5 +1,7 @@
 Welcome to the continuous-deployment-test wiki!
 
-  git clone https://github.com/clecap/continuous-deployment-test
+* Open Atom with no project folders.
+* Open Github package from Atom
+* Clone from https://github.com/clecap/continuous-deployment-test
 
 Th
