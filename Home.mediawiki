@@ -52,6 +52,14 @@ Create a service: (Fill in: task definition arn, subnets and security group)
 List services:
   aws ecs list-services --cluster my-test-cluster 
 
+Lists tasks:
+  aws ecs list-tasks  --cluster my-test-cluster
+
+Get detailed description of tasks (using the arn from list tasks)
+  aws ecs describe-tasks --task "arn:aws:ecs:eu-central-1:499754002549:task/my-test-cluster/e1499a0d3d944bc09d87915ab985414d" --cluster my-test-cluster
+
+From there het the value of the property networkInterfaceId.
+  aws ec2 describe-network-interfaces --network-interface-ids eni-02de9fcafd6d0625d
 
 == Clean Up ==
 Delete repository:
