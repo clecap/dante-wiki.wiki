@@ -8,5 +8,6 @@
 
 
 = Procedure =
-
   aws ecr create-repository --repository-name my-test-repo --region eu-west-1  # create a repository
+
+  aws ecs register-task-definition --region eu-west-1 --cli-input-json file://httpd-td.json  > output/task-defined   # register a task definition
