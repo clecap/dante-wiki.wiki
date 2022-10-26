@@ -13,9 +13,6 @@ Directory ~/.aws contains a file config
 Directory ~/.aws contains a file with the credentials
 
 == Have a VPC ==
-
-  aws ec2 create-vpc --cidr-block 10.0.0.0/16
-
 List vpcs:
   aws ec2 describe-vpcs
 
