@@ -13,3 +13,18 @@ Create a repository:
 
 Register a task definition:
   aws ecs register-task-definition --region eu-west-1 --cli-input-json file://httpd-td.json  > output/task-defined
+
+Create a cluster:
+  aws ecs create-cluster --region eu-west-1 --cluster-name fargate > output/created-cluster
+
+== Clean Up ==
+Delete repository:
+  aws ecr delete-repository --repository-name my-test-repo --region eu-west-1 
+
+List task definitions:
+  aws ecs list-task-definitions --region eu-west-1
+
+Deregister task definitions:
+
+* We cannot delete a task definition completely: https://stackoverflow.com/questions/35045264/how-do-you-delete-an-aws-ecs-task-definition
+
