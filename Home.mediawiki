@@ -23,7 +23,10 @@ Create a security group:
   aws ec2 create-security-group --group-name my-test-group --description "Group for clecap/continuous-deployment-test" > output/security-group
 
 Create a service:
-  aws ecs create-service --region eu-west-1 --service-name my-service --task-definition sample-fargate --desired-count 1 --launch-type "FARGATE" --network-configuration "awsvpcConfiguration={subnets=[subnet-fcc5779b,subnet-f7a318be],securityGroups=[sg-043ab03ec99b60369],assignPublicIp=ENABLED}" --cluster fargate
+  aws ecs create-service --region eu-west-1 --service-name my-service --task-definition sample-fargate --desired-count 1 --launch-type "FARGATE" \
+  --network-configuration "awsvpcConfiguration={subnets=[subnet-fcc5779b,subnet-f7a318be],\
+  securityGroups=[sg-06a70b776d58c081b],
+  assignPublicIp=ENABLED}" --cluster fargate
 
 == Clean Up ==
 Delete repository:
