@@ -35,8 +35,12 @@ Register a task definition:
 Create a cluster:
   aws ecs create-cluster --cluster-name my-test-cluster > output/created-cluster
 
-Create a security group:
+Create a security group and obtain the respective id:
   aws ec2 create-security-group --group-name my-test-group --description "Group for clecap/continuous-deployment-test" > output/security-group
+
+Obtain our subnet ids:
+  aws ec2 describe-subnets --output text --query "Subnets[*].SubnetId"
+
 
 Create a service:
   aws ecs create-service --service-name my-service --task-definition sample-fargate \
