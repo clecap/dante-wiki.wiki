@@ -35,9 +35,13 @@ Create a security group:
 Create a service:
   aws ecs create-service --region eu-west-1 --service-name my-service --task-definition sample-fargate \
   --desired-count 1 --launch-type "FARGATE" \
-  --network-configuration "awsvpcConfiguration={subnets=[subnet-57dc1a2c,subnet-9df1c5d7],\
-  securityGroups=[sg-06a70b776d58c081b],\
-  assignPublicIp=ENABLED}" --cluster fargate
+  --network-configuration "awsvpcConfiguration={subnets=[subnet-a463d3fd, subnet-97e47ae0,subnet-f1502694],\
+  securityGroups=[sg-ce310eab],\
+  assignPublicIp=ENABLED}" --cluster fargate > output/created-service
+
+List services:
+  aws ecs list-services --cluster my-test-cluster --region eu-west-1
+
 
 == Clean Up ==
 Delete repository:
