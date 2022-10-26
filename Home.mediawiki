@@ -33,8 +33,7 @@ Create a service:
 Delete repository:
   aws ecr delete-repository --repository-name my-test-repo --region eu-west-1 
 
-List task definitions:
-  aws ecs list-task-definitions --region eu-west-1
+List task definitions: `aws ecs list-task-definitions --region eu-west-1`
 
 Deregister task definitions:
 
