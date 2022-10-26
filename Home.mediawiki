@@ -17,7 +17,7 @@ Register a task definition:
   aws ecs register-task-definition --region eu-west-1 --cli-input-json file://task1.json  > output/defined-task
 
 Create a cluster:
-  aws ecs create-cluster --region eu-west-1 --cluster-name fargate > output/created-cluster
+  aws ecs create-cluster --region eu-west-1 --cluster-name my-test-cluster > output/created-cluster
 
 == Clean Up ==
 Delete repository:
