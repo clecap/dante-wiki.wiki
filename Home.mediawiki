@@ -1,3 +1,12 @@
+= Requirements =
+== Installed AWS command line ==
+  cd
+  cd tmp
+  curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
+  sudo installer -pkg AWSCLIV2.pkg -target /
+
+
+
 Welcome to the continuous-deployment-test wiki!
 
 * Open Atom with no project folders.
