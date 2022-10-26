@@ -22,7 +22,20 @@ List subnets:
 == Security group with open network access ==
 We need a security group which grants access to the respective ports.
 
+=== Make a security group ===
+  aws ec2 create-security-group  \
+    --group-name my-test-group   \
+    --description "Group for clecap/continuous-deployment-test" \
+    --query 'GroupId'
 
+
+
+
+=== Convenience ===
+Delete security group:
+  aws ec2 delete-security-group --group-name my-test-group 
+
+List security groups:
 
 
 = Procedure =
@@ -81,7 +94,6 @@ Deregister task definitions:
 ** https://stackoverflow.com/questions/60647429/why-task-definitions-are-not-deleted
 
 
-Delete security group:
-  aws ec2 delete-security-group --group-name my-test-group 
+
 
 
