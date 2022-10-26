@@ -25,7 +25,7 @@ Create a security group:
 Create a service:
   aws ecs create-service --region eu-west-1 --service-name my-service --task-definition sample-fargate \
   --desired-count 1 --launch-type "FARGATE" \
-  --network-configuration "awsvpcConfiguration={subnets=[subnet-fcc5779b,subnet-f7a318be],\
+  --network-configuration "awsvpcConfiguration={subnets=[subnet-57dc1a2c,subnet-9df1c5d7],\
   securityGroups=[sg-06a70b776d58c081b],\
   assignPublicIp=ENABLED}" --cluster fargate
 
@@ -33,7 +33,8 @@ Create a service:
 Delete repository:
   aws ecr delete-repository --repository-name my-test-repo --region eu-west-1 
 
-List task definitions: `aws ecs list-task-definitions --region eu-west-1`
+List task definitions: 
+  aws ecs list-task-definitions --region eu-west-1
 
 Deregister task definitions:
 
