@@ -19,36 +19,36 @@ List subnets:
 
 = Procedure =
 Create a repository:
-  aws ecr create-repository --repository-name my-test-repo --region eu-west-1 
+  aws ecr create-repository --repository-name my-test-repo
 
 Write a task definition: See samples: task?.json
 
 Register a task definition:
-  aws ecs register-task-definition --region eu-west-1 --cli-input-json file://task1.json  > output/defined-task
+  aws ecs register-task-definition --cli-input-json file://task1.json  > output/defined-task
 
 Create a cluster:
-  aws ecs create-cluster --region eu-west-1 --cluster-name my-test-cluster > output/created-cluster
+  aws ecs create-cluster --cluster-name my-test-cluster > output/created-cluster
 
 Create a security group:
   aws ec2 create-security-group --group-name my-test-group --description "Group for clecap/continuous-deployment-test" > output/security-group
 
 Create a service:
-  aws ecs create-service --region eu-west-1 --service-name my-service --task-definition sample-fargate \
+  aws ecs create-service --service-name my-service --task-definition sample-fargate \
   --desired-count 1 --launch-type "FARGATE" \
   --network-configuration "awsvpcConfiguration={subnets=[subnet-a463d3fd, subnet-97e47ae0,subnet-f1502694],\
   securityGroups=[sg-ce310eab],\
   assignPublicIp=ENABLED}" --cluster fargate > output/created-service
 
 List services:
-  aws ecs list-services --cluster my-test-cluster --region eu-west-1
+  aws ecs list-services --cluster my-test-cluster 
 
 
 == Clean Up ==
 Delete repository:
-  aws ecr delete-repository --repository-name my-test-repo --region eu-west-1 
+  aws ecr delete-repository --repository-name my-test-repo 
 
 List task definitions: 
-  aws ecs list-task-definitions --region eu-west-1
+  aws ecs list-task-definitions
 
 Deregister task definitions:
 
