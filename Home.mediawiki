@@ -7,11 +7,6 @@
   rm AWSCLIV2.pkg
 
 
+= Procedure =
 
-Welcome to the continuous-deployment-test wiki!
-
-* Open Atom with no project folders.
-* Open Github package from Atom
-* Clone from https://github.com/clecap/continuous-deployment-test
-
-Th
+  aws ecr create-repository --repository-name my-test-repo --region eu-west-1  # create a repository
