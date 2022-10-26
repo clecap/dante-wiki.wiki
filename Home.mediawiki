@@ -28,19 +28,28 @@ We need a security group which grants access to the respective ports.
     --description "Group for clecap/continuous-deployment-test" \
     --query 'GroupId'
 
-
-
+=== Configure a security group ===
+Below plug in the groupid obtained from above.
+  aws ec2 authorize-security-group-ingress \
+  --group-id sg-0a3df387139cf257d \
+  --protocol tcp --port 80 --cidr 0.0.0.0/0
 
 === Convenience ===
-Delete security group:
+Delete security group (works only if it is not used in a network interface)
   aws ec2 delete-security-group --group-name my-test-group 
 
-List security groups:
+List security groups: Works best in console, EC2 -> Security groups in the correct region.
+
+
+
+
+== Repository ==
+Create a repository:
+  aws ecr create-repository --repository-name my-test-repo
+
 
 
 = Procedure =
-Create a repository:
-  aws ecr create-repository --repository-name my-test-repo
 
 Write a task definition: See samples: task?.json
 
