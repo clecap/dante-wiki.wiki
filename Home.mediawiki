@@ -19,6 +19,11 @@ List vpcs:
 List subnets:
   aws ec2 describe-subnets
 
+== Security group with open network access ==
+We need a security group which grants access to the respective ports.
+
+
+
 
 = Procedure =
 Create a repository:
@@ -58,6 +63,10 @@ Get detailed description of tasks (using the arn from list tasks)
 From there het the value of the property networkInterfaceId.
   aws ec2 describe-network-interfaces --network-interface-ids eni-02de9fcafd6d0625d
 
+
+== Status ==
+
+
 == Clean Up ==
 Delete repository:
   aws ecr delete-repository --repository-name my-test-repo 
@@ -71,5 +80,8 @@ Deregister task definitions:
 ** https://stackoverflow.com/questions/35045264/how-do-you-delete-an-aws-ecs-task-definition
 ** https://stackoverflow.com/questions/60647429/why-task-definitions-are-not-deleted
 
+
 Delete security group:
   aws ec2 delete-security-group --group-name my-test-group 
+
+
