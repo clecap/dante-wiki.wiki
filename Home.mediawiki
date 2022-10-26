@@ -41,13 +41,13 @@ Create a security group and obtain the respective id:
 Obtain our subnet ids:
   aws ec2 describe-subnets --output text --query "Subnets[*].SubnetId"
 
-
-Create a service:
-  aws ecs create-service --service-name my-service --task-definition sample-fargate \
+Create a service: (Fill in: task definition arn, subnets and security group)
+  aws ecs create-service --service-name my-service \
+  --task-definition arn:aws:ecs:eu-central-1:499754002549:task-definition/sample-fargate:2 \
   --desired-count 1 --launch-type "FARGATE" \
-  --network-configuration "awsvpcConfiguration={subnets=[subnet-a463d3fd, subnet-97e47ae0,subnet-f1502694],\
-  securityGroups=[sg-ce310eab],\
-  assignPublicIp=ENABLED}" --cluster fargate > output/created-service
+  --network-configuration "awsvpcConfiguration={subnets=[subnet-57dc1a2c,subnet-9df1c5d7,subnet-1d07a074],\
+  securityGroups=[sg-0a9876ce47f87d037],\
+  assignPublicIp=ENABLED}" --cluster my-test-cluster > output/created-service
 
 List services:
   aws ecs list-services --cluster my-test-cluster 
