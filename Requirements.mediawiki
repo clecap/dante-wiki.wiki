@@ -3,6 +3,7 @@
   brew install jq
   apt-get install jq
 See https://stedolan.github.io/jq/download/
+Needed for parsing the QWS command line responses.
 
 == Installed AWS command line tools ==
   cd
