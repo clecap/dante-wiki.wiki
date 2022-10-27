@@ -27,50 +27,34 @@ Delete security group (works only if it is not used in a network interface)
 List security groups: Works best in console, EC2 -> Security groups in the correct region.
 
 
-
-
 == Repository ==
 Create a repository:
   aws ecr create-repository --repository-name my-test-repo
 
 
-
 = Procedure =
 
-Write a task definition: See samples: task?.json
 
-Register a task definition:
-  aws ecs register-task-definition --cli-input-json file://task1.json  > output/defined-task
 
-Create a cluster:
-  aws ecs create-cluster --cluster-name my-test-cluster > output/created-cluster
+== Task Definitions ==
+* Write a task definition: See samples: task?.json
+ ./registerTaskDefinition.sh TASK_NAME
 
-Create a security group and obtain the respective id:
-  aws ec2 create-security-group --group-name my-test-group --description "Group for clecap/continuous-deployment-test" > output/security-group
+  ./listTaskDefinitions.sh
 
-Obtain our subnet ids:
-  aws ec2 describe-subnets --output text --query "Subnets[*].SubnetId"
+== Create Cluster ==
+  ./createCluster.sh
 
-Create a service: (Fill in: task definition arn, subnets and security group)
-  aws ecs create-service --service-name my-service \
-  --task-definition arn:aws:ecs:eu-central-1:499754002549:task-definition/sample-fargate:2 \
-  --desired-count 1 --launch-type "FARGATE" \
-  --network-configuration "awsvpcConfiguration={subnets=[subnet-57dc1a2c,subnet-9df1c5d7,subnet-1d07a074],\
-  securityGroups=[sg-0a9876ce47f87d037],\
-  assignPublicIp=ENABLED}" --cluster my-test-cluster > output/created-service
+  ./createService.sh ARN-OF-TASK-DEFINITION
 
-List services:
-  aws ecs list-services --cluster my-test-cluster 
-
-Lists tasks:
-  aws ecs list-tasks  --cluster my-test-cluster
+  ./listServices.sh
+  ./listTasks.sh
 
 Get detailed description of tasks (using the arn from list tasks)
   aws ecs describe-tasks --task "arn:aws:ecs:eu-central-1:499754002549:task/my-test-cluster/e1499a0d3d944bc09d87915ab985414d" --cluster my-test-cluster
 
 From there het the value of the property networkInterfaceId.
   aws ec2 describe-network-interfaces --network-interface-ids eni-02de9fcafd6d0625d
-
 
 == Status ==
 
