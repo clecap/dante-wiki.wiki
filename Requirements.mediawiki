@@ -1,5 +1,10 @@
 = Requirements =
-== Installed AWS command line ==
+== Installed jq ==
+  brew install jq
+  apt-get install jq
+See https://stedolan.github.io/jq/download/
+
+== Installed AWS command line tools ==
   cd
   cd tmp
   curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
