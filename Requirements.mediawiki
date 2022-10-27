@@ -1,0 +1,43 @@
+= Requirements =
+== Installed AWS command line ==
+  cd
+  cd tmp
+  curl "https://awscli.amazonaws.com/AWSCLIV2.pkg" -o "AWSCLIV2.pkg"
+  sudo installer -pkg AWSCLIV2.pkg -target /
+  rm AWSCLIV2.pkg
+
+== Configured command line ==
+Directory ~/.aws contains a file config
+  [default]
+  region = eu-central-1
+Directory ~/.aws contains a file with the credentials
+
+== Have a VPC ==
+List vpcs:
+  aws ec2 describe-vpcs
+
+List subnets:
+  aws ec2 describe-subnets
+
+== Security group with open network access ==
+We need a security group which grants access to the respective ports.
+
+=== Make a security group ===
+  aws ec2 create-security-group  \
+    --group-name my-test-group   \
+    --description "Group for clecap/continuous-deployment-test" \
+    --query 'GroupId'
+
+=== Configure a security group ===
+Below plug in the groupid obtained from above.
+  aws ec2 authorize-security-group-ingress \
+  --group-id sg-0a3df387139cf257d \
+  --protocol tcp --port 80 --cidr 0.0.0.0/0
+
+=== Convenience ===
+Delete security group (works only if it is not used in a network interface)
+  aws ec2 delete-security-group --group-name my-test-group 
+
+List security groups: Works best in console, EC2 -> Security groups in the correct region.
+
+
