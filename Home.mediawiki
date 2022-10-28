@@ -1,7 +1,7 @@
 
 == Create Project ==
 
-* Prepares an S3 bucket as input source of the build process
+* Prepare an S3 bucket as input source of the build process
 * Creates a service role for the build process
 * Create a project
 * Kick off the build process
@@ -11,3 +11,11 @@
 * createCluster
 * register TaskDefinition
 * createService
+
+* List all running tasks and discover the public IPs to which they have been bound
+  ./listTasks.sh
+
+
+
+
+a
