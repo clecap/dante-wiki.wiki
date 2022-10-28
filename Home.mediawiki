@@ -1,6 +1,11 @@
+== Family Construction ==
+* Create a repository, where we store all the versions of the images
+  ./prepareRepository.sh FAMILYNAME 
+* Create a directory in which we store the dockerfile and supporting files
+* Create a build project for transforming dockerfile and supporting files into a runnable image
+* Create a task definition
 
-== Create Project ==
-
+=== Create Project ===
 * Prepare an S3 bucket as input source of the build process
 * Creates a service role for the build process
 * Create a project
