@@ -3,6 +3,7 @@ We want to provide a mechanism for receiving an email as notification as soon as
 
 == Procedure ==
 * Open AWS SNS console
+* Ensure you are in the correct region
 * On the left, navigate to '''Topics'''
 * '''Create topic''' of type "Standard"
 * Write down the ARN of the topic. (In my case: arn:aws:sns:eu-central-1:499754002549:BuildTopic)
@@ -13,3 +14,14 @@ We want to provide a mechanism for receiving an email as notification as soon as
 * Click "Create subscription"
 * Read at the respective email address.
 * Click "Confirm subscription"
+
+== Raise an event ==
+* Open AWS CloudWatch console 
+* Ensure you are in the correct region
+* On the left, navigate to '''Events->Rules'''
+* '''Create Rule'''
+** Event Source: Event Pattern
+** Service Name: "CodeBuild"
+** Add Target:
+*** SNS topic
+*** Pick the topic just defined
