@@ -34,8 +34,6 @@ Create a repository:
 
 = Procedure =
 
-
-
 == Task Definitions ==
 * Write a task definition: See samples: task?.json
  ./registerTaskDefinition.sh TASK_NAME
@@ -57,20 +55,6 @@ From there het the value of the property networkInterfaceId.
   aws ec2 describe-network-interfaces --network-interface-ids eni-02de9fcafd6d0625d
 
 == Status ==
-
-
-== Clean Up ==
-Delete repository:
-  aws ecr delete-repository --repository-name my-test-repo 
-
-List task definitions: 
-  aws ecs list-task-definitions
-
-Deregister task definitions:
-
-* We cannot delete a task definition completely: 
-** https://stackoverflow.com/questions/35045264/how-do-you-delete-an-aws-ecs-task-definition
-** https://stackoverflow.com/questions/60647429/why-task-definitions-are-not-deleted
 
 
 
