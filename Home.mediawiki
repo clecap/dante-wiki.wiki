@@ -1,1 +1,7 @@
-q
+
+== Create Project ==
+
+* Prepares an S3 bucket as input source of the build process
+* Creates a service role for the build process
+* Create a project
+* Kick off the build process
