@@ -5,3 +5,9 @@
 * Creates a service role for the build process
 * Create a project
 * Kick off the build process
+
+
+== Create Run Environment ==
+* createCluster
+* register TaskDefinition
+* createService
