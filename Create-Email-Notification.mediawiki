@@ -1,0 +1,14 @@
+== Goal ==
+We want to provide a mechanism for receiving an email as notification as soon as specific events occur in the build process.
+
+== Procedure ==
+* Open AWS SNS console
+* On the left, navigate to '''Topics'''
+* '''Create topic''' of type "Standard"
+* On the left, navigate to '''Subscriptions'''
+* '''Create subscription'''
+* Protocol: Select "email"
+* Enter endpoint email address. 
+* Click "Create subscription"
+* Read at the respective email address.
+* Click "Confirm subscription"
