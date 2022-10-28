@@ -2,6 +2,7 @@
 * Create a repository, where we store all the versions of the images
   ./prepareRepository.sh FAMILYNAME 
 * Create a directory in which we store the dockerfile and supporting files
+  Should be identical to FAMILYNAME
 * Create a build project for transforming dockerfile and supporting files into a runnable image
 * Create a task definition
 
