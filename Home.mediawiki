@@ -12,12 +12,14 @@
 ** <code>build</code>: For the build process
  ./prepareDirectory.sh *familyname*
 
-== Do the programming ==
-Inside of directory '''familyname/src'''
-* Write up a <code>Dockerfile</code>
-* Write up an entry command <code>/entrypoint.sh</code>
-* Write up a <code>.dockerignore</code>
-* Write up a <code>buildspec.yml</code> file, describing the steps to be taken in the build process.
+== Step 4: Do the programming ==
+Inside of directory <code>familyname/src</code>
+* Write up a file <code>Dockerfile</code>, see example
+* Write up a file <code>entrypoint.sh</code> and provide <code>chmod 700</code>, see example
+** In Dockerfile use as entrypoint <code>ENTRYPOINT ["/entrypoint.sh"]</code>
+** In Dockerfile do not forget to copy using <code>COPY entrypoint.sh /</code>
+* Write up a <code>.dockerignore</code> if necessary
+* Write up a <code>buildspec.yml</code> file, describing the steps to be taken in the build process, see example
 
 ==  ==
 * Create a task definition
