@@ -11,34 +11,38 @@ NOTE: <familyname> must be lower case
   mkdir familyname/src
 
 == Do the programming ==
-Inside of directory familyname/src
-* Write up a Dockerfile 
-** Entrypoint shall be <code>a</code>
-* Write up a .dockerignore
-* Write up a buildspec.yml file, describing the steps to be taken in the build process.
+Inside of directory '''familyname/src'''
+* Write up a <code>Dockerfile</code>
+* Write up an entry command <code>/entrypoint.sh</code>
+* Write up a <code>.dockerignore</code>
+* Write up a <code>buildspec.yml</code> file, describing the steps to be taken in the build process.
 
 ==  ==
-* Create a build project for transforming dockerfile and supporting files into a runnable image
 * Create a task definition
 
 === Create a Build Project ===
-  cd to the repository, not the task directory.
+This transforms the dockerfile and its context into a runnable docker image.
+
+In the directory of the git repository, not in the task directory:
   ./createProject.sh *familyname*
+
+This command
 * Prepares an S3 bucket as input source of the build process
 * Creates a service role for the build process
 * Creates a build project
 * Kicks off the build process
 * Sends an email as soon as the build process has finished
 
-== Create Run Environment ==
-* createCluster
+== Run Project ==
 * register TaskDefinition
+  ./defineTask.sh  familyname
+* createCluster
 * createService
 
+== Use Project ==
 * List all running tasks and discover the public IPs to which they have been bound
   ./listTasks.sh
 
+== Cleanup Project ==
 
 
-
-a
