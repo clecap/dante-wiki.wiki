@@ -36,8 +36,7 @@ This command
 * Creates a service role for the build process
 * Creates a build project
 * Kicks off the build process
-* Sends us an email as soon as the build process has finished (provided we did the configuration properly as described
-in [[Create Email Notification]])
+* Sends us an email as soon as the build process has finished (provided we did the configuration properly as described in [[Create Email Notification]])
 
 == Step 7: Run Project ==
   ./runMe.sh *familyname*
