@@ -29,7 +29,7 @@ Inside of directory <code>familyname/src</code>
 
 Note: If you change defineTask-template, do not forget to copy it in into the def directory by calling ./prepareDirectory.sh again.
 
-=== Step 6: Build Project ===
+== Step 6: Build Project ==
   ./buildProject.sh *familyname*    # do this in the main directory, as before, not in the task directory
 This command
 * Prepares an S3 bucket as input source of the build process
