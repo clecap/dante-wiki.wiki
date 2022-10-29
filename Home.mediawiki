@@ -5,7 +5,7 @@ NOTE: <familyname> must be lower case
   ./prepareRepository.sh <familyname>
 
 == Create a directory structure for familyname ==
-  mkdir <familyname>
+  mkdir [familyname]
   cd <familyname>
   mkdir <familyname>/build
   mkdir <familyname>/src
