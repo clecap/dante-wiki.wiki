@@ -1,17 +1,32 @@
-== Family Construction ==
-* Create a repository, where we store all the versions of the images
-  ./prepareRepository.sh FAMILYNAME 
-* Create a directory in which we store the dockerfile and supporting files
-  Should be identical to FAMILYNAME
+NOTE: <familyname> must be lower case
+
+== Create a respository for the images ==
+* Create a repository, where we will store all the versions of the images
+  ./prepareRepository.sh <familyname>
+
+== Create a directory structure for <familyname> ==
+  mkdir <familyname>
+  cd <familyname>
+  mkdir <familyname>/build
+  mkdir <familyname>/src
+
+== Do the programming ==
+* Write a Dockerfile 
+* Write a .dockerignore
+* Write a buildspec.yml for describing the steps to be taken in the build process
+
+==  ==
 * Create a build project for transforming dockerfile and supporting files into a runnable image
 * Create a task definition
 
-=== Create Project ===
-* Prepare an S3 bucket as input source of the build process
+=== Create a Build Project ===
+  cd to the repository, not the task directory.
+  ./createProject.sh
+* Prepares an S3 bucket as input source of the build process
 * Creates a service role for the build process
-* Create a project
-* Kick off the build process
-
+* Creates a build project
+* Kicks off the build process
+* Sends an email as soon as the build process has finished
 
 == Create Run Environment ==
 * createCluster
