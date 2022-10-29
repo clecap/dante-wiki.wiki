@@ -1,5 +1,6 @@
 == Family Concept ==
-This project knows of a parameter called <code>familyname</code> which identifies a specific type of tasks.
+* This project knows of a parameter called <code>*familyname*</code> which identifies a specific type of tasks.
+* A <code>*familyname*</code> must contain lowercase letters and numbers.
 
 == Create a respository for the images ==
 * Create a repository, where we will store all the versions of the images
