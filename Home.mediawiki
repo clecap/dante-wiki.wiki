@@ -21,21 +21,22 @@ Inside of directory <code>familyname/src</code>
 * Write up a <code>.dockerignore</code> if necessary
 * Write up a <code>buildspec.yml</code> file, describing the steps to be taken in the build process, see example
 
-==  ==
+== HM ==
+* Write up a task definition
 * Create a task definition
 
-=== Create a Build Project ===
+=== Step 5: Build Project ===
 This transforms the dockerfile and its context into a runnable docker image.
 
 In the directory of the git repository, not in the task directory:
-  ./createProject.sh *familyname*
+  ./buildProject.sh *familyname*
 
 This command
 * Prepares an S3 bucket as input source of the build process
 * Creates a service role for the build process
 * Creates a build project
 * Kicks off the build process
-* Sends an email as soon as the build process has finished
+* Sends us an email as soon as the build process has finished (provided we did the configuration properly as defined here)
 
 == Run Project ==
 * register TaskDefinition
