@@ -1,4 +1,5 @@
-NOTE: <familyname> must be lower case
+== Family Concept ==
+This project knows of a parameter called <code>familyname</code> which identifies a specific type of tasks.
 
 == Create a respository for the images ==
 * Create a repository, where we will store all the versions of the images
