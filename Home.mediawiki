@@ -6,7 +6,7 @@ NOTE: <familyname> must be lower case
 
 == Create a directory structure for familyname ==
   mkdir [familyname]
-  cd <familyname>
+  cd &lt;familyname&gt;
   mkdir <familyname>/build
   mkdir <familyname>/src
 
