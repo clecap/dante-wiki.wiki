@@ -11,9 +11,11 @@ NOTE: <familyname> must be lower case
   mkdir familyname/src
 
 == Do the programming ==
-* Write a Dockerfile 
-* Write a .dockerignore
-* Write a buildspec.yml for describing the steps to be taken in the build process
+Inside of directory familyname/src
+* Write up a Dockerfile 
+** Entrypoint shall be <code>a</code>
+* Write up a .dockerignore
+* Write up a buildspec.yml file, describing the steps to be taken in the build process.
 
 ==  ==
 * Create a build project for transforming dockerfile and supporting files into a runnable image
