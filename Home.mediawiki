@@ -1,16 +1,16 @@
-== Family Concept ==
+== Step 1: Choose family name ==
 * This project knows of a parameter called <code>*familyname*</code> which identifies a specific type of tasks.
 * A <code>*familyname*</code> must contain lowercase letters and numbers.
 
-== Create a respository for the images ==
+== Step 2: Create a respository for the images ==
 * Create a repository, where we will store all the versions of the images
   ./prepareRepository.sh  *familyname*
 
-== Create a directory structure for familyname ==
-  mkdir familyname
-  cd  familyname
-  mkdir familyname/build
-  mkdir familyname/src
+== Step 3: Create a directory structure for ==
+* Create a directory structure
+** <code>src</code>: For the sources
+** <code>build</code>: For the build process
+ ./prepareDirectory.sh *familyname*
 
 == Do the programming ==
 Inside of directory '''familyname/src'''
