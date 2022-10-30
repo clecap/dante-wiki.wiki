@@ -4,4 +4,5 @@
 
 
 === Service is running, task is not. Why? ===
-* Check ECS => Cluser => Service => Events Tab for error messages.
+* Check ECS => Clusters => Specific cluster => Services => Specific service => Events Tab for error messages.
+* Check ECS => Clusters => Specific cluster => Services => Specific service => Task Tab => go to Tasks with Task status: Stopped for error messages
