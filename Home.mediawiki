@@ -1,3 +1,4 @@
+= Preparations =
 == Step 1: Choose family name ==
 * This project knows of a parameter called <code>*familyname*</code> which identifies a specific type of tasks.
 * A <code>*familyname*</code> must contain lowercase letters and numbers.
@@ -13,6 +14,7 @@
 ** <code>def</code>: For the task definition files
 ** <code>build</code>: For the build process
 
+= Deploying =
 == Step 4: Do the programming ==
 Inside of directory <code>familyname/src</code>
 * Write up a file <code>Dockerfile</code>, see example
