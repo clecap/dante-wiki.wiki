@@ -27,4 +27,4 @@ We want to provide a mechanism for receiving an email as notification as soon as
 *** Pick the topic just defined
 
 == References ==
-* https://docs.aws.amazon.com/codebuild/latest/userguide/sample-build-notifications.html
+* [AWS Doc for Sample Build Notification](https://docs.aws.amazon.com/codebuild/latest/userguide/sample-build-notifications.html)
