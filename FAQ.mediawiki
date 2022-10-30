@@ -1,3 +1,7 @@
+=== Where can I find? ===
+* Task definitions: In AWS ECS: Elastic Container Service.
 
-=== Where can I find task definitions? ===
-AWS ECS: Elastic Container Service.
+
+
+=== Service is running, task is not. Why? ===
+* Check ECS => Cluser => Service => Events Tab for error messages.
