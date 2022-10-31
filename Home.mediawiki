@@ -23,7 +23,7 @@ Inside of directory <code>familyname/src</code>
 * Write up a <code>.dockerignore</code> if necessary
 * Write up a <code>buildspec.yml</code> file, describing the steps to be taken in the build process, see example
 
-== Step 5: Build Project ==
+== Step 4: Build Project ==
   ./buildProject.sh *familyname*    # do this in the main directory, as before, not in the task directory
 This command
 * Prepares an S3 bucket as input source of the build process
