@@ -58,5 +58,8 @@ This command
 * Then we can connect to the service at the required IP addresses
 
 == Step 9: Cleanup Project ==
-  ./clean.sh *familyname*
+  ./cleanAll.sh *familyname*  # cleansalso build project and repository
+  ./clean.sh *familyname*  # cleans only cluster and service
+
+
 
