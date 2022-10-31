@@ -3,13 +3,10 @@
 * This project knows of a parameter called <code>*familyname*</code> which identifies a specific type of tasks.
 * A <code>*familyname*</code> must contain lowercase letters and numbers.
 
-== Step 2: Create a respository for the images ==
-  ./prepareRepository.sh  *familyname*
-* This creates a repository, where we will store all the versions of the images
-
-== Step 3: Create a directory structure for ==
- ./prepareDirectory.sh *familyname*
-* This creates a directory structure
+== Step 1: Prepare family infrastructure =
+  ./prepare.sh  *familyname*
+* Creates a repository in the AWS ECR elastic container registry, where we will store all the versions of the images
+* Creates a directory structure where we will do the programming
 ** <code>src</code>: For the source files
 ** <code>def</code>: For the task definition files
 ** <code>build</code>: For the build process
