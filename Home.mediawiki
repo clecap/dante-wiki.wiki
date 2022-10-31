@@ -14,7 +14,7 @@
 ** <code>def</code>: For the task definition files
 ** <code>build</code>: For the build process
 
-= Deploying =
+= Building the Image =
 == Step 4: Do the programming ==
 Inside of directory <code>familyname/src</code>
 * Write up a file <code>Dockerfile</code>, see example
@@ -24,14 +24,7 @@ Inside of directory <code>familyname/src</code>
 * Write up a <code>.dockerignore</code> if necessary
 * Write up a <code>buildspec.yml</code> file, describing the steps to be taken in the build process, see example
 
-== Step 5: Define the task context ==
-* Edit the <code>file def/defineTask.sh</code> if necessary
-* Then register the task definition by calling in the '''main'''directory
-  ./registerTaskDef.sh *familyname*
-
-Note: If you change defineTask-template, do not forget to copy it in into the def directory by calling ./prepareDirectory.sh again.
-
-== Step 6: Build Project ==
+== Step 5: Build Project ==
   ./buildProject.sh *familyname*    # do this in the main directory, as before, not in the task directory
 This command
 * Prepares an S3 bucket as input source of the build process
@@ -40,13 +33,25 @@ This command
 * Kicks off the build process
 * Sends us an email as soon as the build process has finished (provided we did the configuration properly as described in [[Create Email Notification]])
 
+
+
+= Running the Image =
+
+== Step 6: Define a task context ==
+* Edit the <code>file def/defineTask.sh</code> if necessary
+* Then register the task definition by calling in the '''main'''directory
+  ./registerTaskDef.sh *familyname*
+
+Note: If you change defineTask-template, do not forget to copy it in into the def directory by calling ./prepareDirectory.sh again.
+
 == Step 7: Run Project ==
   ./runMe.sh *familyname*
 This command
 * creates a cluster
 * creates a service running the requested number of tasks
 
-== Step 8: Use Project ==
+= Using the Image =
+== Step 8: Accessing ==
   ./listTasks.sh *familyname*
 * Lists all running tasks and discovers the public IPs to which they have been bound
 * Then we can connect to the service at the required IP addresses
