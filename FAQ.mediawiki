@@ -1,6 +1,7 @@
 === Where can I find? ===
 * Task definitions: In AWS ECS: Elastic Container Service.
 * Log of the build project: In AWS CloudWatch => Logs => Log groups
+* Log of the running tasks: In AWS CloudWatch => Logs => Log groups
 
 
 === Service is running, task is not. Why? ===
