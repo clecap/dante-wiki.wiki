@@ -32,16 +32,18 @@ This command
 * Kicks off the build process
 * Sends us an email as soon as the build process has finished (provided we did the configuration properly as described in [[Create Email Notification]])
 
+'''In case changes are made in the project: Repeat all steps after 3'''
 
-
-= Running the Image =
+= Defining the Task =
 
 == Step 6: Define a task context ==
-* Edit the <code>file def/defineTask.sh</code> if necessary
-* Then register the task definition by calling in the '''main'''directory
+* Edit the file <code>def/defineTask.sh</code> if necessary
+* Then register the task definition by calling (in the '''main''' directory)
   ./registerTaskDef.sh *familyname*
 
 Note: If you change defineTask-template, do not forget to copy it in into the def directory by calling ./prepareDirectory.sh again.
+
+= Running the Image =
 
 == Step 7: Run Project ==
   ./runMe.sh *familyname*
