@@ -6,7 +6,7 @@ We want to provide a mechanism for receiving an email as notification as soon as
 * Ensure you are in the correct region
 * On the left, navigate to '''Topics'''
 * '''Create topic''' of type "Standard"
-* Write down the ARN of the topic.
+* Write down the ARN of the topic. We might want to create 3 topics for flexibility.
 ** arn:aws:sns:eu-central-1:499754002549:BuildFailed
 ** arn:aws:sns:eu-central-1:499754002549:BuildSucceeded
 ** arn:aws:sns:eu-central-1:499754002549:BuildTopic
@@ -27,7 +27,9 @@ We want to provide a mechanism for receiving an email as notification as soon as
 ** Service Name: "CodeBuild"
 ** Add Target:
 *** SNS topic
-*** Pick the topic just defined
+*** Pick the topic just defined, for example for BuildTopic we could use:
+  {"build-status":"$.detail.build-status","project-name":"$.detail.project-name","build-id":"$.detail.build-id"}
+  "Build '<build-id>' for build project '<project-name>' has reached the build status of '<build-status>'."
 
 == References ==
 * [https://docs.aws.amazon.com/codebuild/latest/userguide/sample-build-notifications.html AWS Doc for Sample Build Notification]
