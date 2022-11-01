@@ -46,7 +46,7 @@ Note: If you change defineTask-template, do not forget to copy it in into the de
 = Running the Image =
 
 == Step 7: Run Project ==
-  ./runMe.sh *familyname*
+  ./run.sh *familyname*
 This command
 * creates a cluster
 * creates a service running the requested number of tasks
