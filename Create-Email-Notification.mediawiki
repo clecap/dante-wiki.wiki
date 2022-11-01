@@ -1,12 +1,15 @@
 == Goal ==
 We want to provide a mechanism for receiving an email as notification as soon as specific events occur in the build process.
 
-== Procedure ==
-* Open AWS SNS console
+== Define Notification Mechanism ==
+* Open '''AWS SNS''' console
 * Ensure you are in the correct region
 * On the left, navigate to '''Topics'''
 * '''Create topic''' of type "Standard"
-* Write down the ARN of the topic. (In my case: arn:aws:sns:eu-central-1:499754002549:BuildTopic)
+* Write down the ARN of the topic.
+** arn:aws:sns:eu-central-1:499754002549:BuildFailed
+** arn:aws:sns:eu-central-1:499754002549:BuildSucceeded
+** arn:aws:sns:eu-central-1:499754002549:BuildTopic
 * On the left, navigate to '''Subscriptions'''
 * '''Create subscription'''
 * Protocol: Select "email"
@@ -15,8 +18,8 @@ We want to provide a mechanism for receiving an email as notification as soon as
 * Read at the respective email address.
 * Click "Confirm subscription"
 
-== Raise an event ==
-* Open AWS CloudWatch console 
+== Define Event Rules ==
+* Open '''AWS CloudWatch''' console 
 * Ensure you are in the correct region
 * On the left, navigate to '''Events->Rules'''
 * '''Create Rule'''
