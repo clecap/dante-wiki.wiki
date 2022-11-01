@@ -45,21 +45,28 @@ Note: If you change defineTask-template, do not forget to copy it in into the de
 
 = Running the Image =
 
-== Step 7: Run Project ==
+== Step 7: Run the project ==
   ./run.sh *familyname*
 This command
 * creates a cluster
 * creates a service running the requested number of tasks
 
 = Using the Image =
-== Step 8: Accessing ==
-  ./listTasks.sh *familyname*
+== Step 8: Use the project ==
+  ./use.sh *familyname*
 * Lists all running tasks and discovers the public IPs to which they have been bound
 * Then we can connect to the service at the required IP addresses
 
+== Step 9: Stop the project ==
+  ./stop.sh *familyname*
+
+  ./clean.sh *familyname*  # cleans only cluster and service
+
+= Ultimate cleanup =
+
 == Step 9: Cleanup Project ==
   ./cleanAll.sh *familyname*  # cleansalso build project and repository
-  ./clean.sh *familyname*  # cleans only cluster and service
+
 
 
 
