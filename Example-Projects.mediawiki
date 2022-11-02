@@ -1,2 +1,4 @@
 = ssh =
-Contains a sample of an alpine docker image.
+* Contains a minimal sample of an alpine docker image with a running ssh daemon.
+* After a fresh start we might need to revoke the local ssh key using:
+  ssh-keygen -R ssh.iuk.one
