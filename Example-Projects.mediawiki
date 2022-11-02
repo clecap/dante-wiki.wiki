@@ -1,0 +1,2 @@
+= ssh =
+Contains a sample of an alpine docker image.
