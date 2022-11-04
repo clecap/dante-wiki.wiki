@@ -1,0 +1,5 @@
+  ./prepare.sh  familyname
+  ./build.sh      familyname
+  ./registerTaskDef.sh  familyname
+  ./run.sh     familyname
+  ./use.sh     familyname
