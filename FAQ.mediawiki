@@ -1,7 +1,8 @@
 === Where can I find? ===
 * Task definitions: In AWS ECS: Elastic Container Service.
-* Log of the build project: In AWS CloudWatch => Logs => Log groups
-* Log of the running tasks: In AWS CloudWatch => Logs => Log groups
+* Long Log of the build project: In AWS CloudWatch => Logs => Log groups
+* Long Log of the running tasks: In AWS CloudWatch => Logs => Log groups
+* Rules when and how to generate the email notification: In AWS CloudWatch => Events => Rules
 
 
 === Service is running, task is not. Why? ===
