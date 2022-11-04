@@ -37,11 +37,9 @@ This command
 = Defining the Task =
 
 == Step 6: Define a task context ==
-* Edit the file <code>def/defineTask.sh</code> if necessary
+* Adjust the files in the <code>def</code> directory, if necessary
 * Then register the task definition by calling (in the '''main''' directory)
-  ./registerTaskDef.sh *familyname*
-
-Note: If you change defineTask-template, do not forget to copy it in into the def directory by calling ./prepareDirectory.sh again.
+  ./task.sh *familyname*
 
 = Running the Image =
 
