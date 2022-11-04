@@ -1,6 +1,6 @@
   ./prepare.sh          familyname  # prepares
   ./build.sh            familyname  # builds
-  ./registerTaskDef.sh  familyname  # registers a new task
+  ./task.sh  familyname  # define the parameters of a task definition
   ./run.sh              familyname  # run container, service and task
   ./use.sh              familyname  # shows IP
   ./stop.sh             familyname  # stops task
