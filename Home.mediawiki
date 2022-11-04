@@ -46,10 +46,12 @@ This command
 = Running the Image =
 
 == Step 7: Run the project ==
-  ./run.sh *familyname*
+  ./run.sh *familyname*  *task-definition-number*
 This command
 * creates a cluster
 * creates a service running the requested number of tasks
+
+To find out the existing (and: the last) numbers of task definitions: <code>./taskDefinition.sh  *familyname*</code>
 
 = Using the Image =
 == Step 8: Use the project ==
