@@ -6,3 +6,7 @@
   ./stop.sh             familyname  # stops task
   ./clean.sh            familyname  # removes cluster and service
   ./cleanAll.sh         familyname  # cleans everything
+
+
+=== Fix ssh key problem ===
+ssh-keygen -R ssh.iuk.one
