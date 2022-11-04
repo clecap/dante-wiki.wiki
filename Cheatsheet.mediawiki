@@ -8,5 +8,8 @@
   ./cleanAll.sh         familyname  # cleans everything
 
 
+=== List task definitions ===
+  ./listDefinitions.sh    familyname
+
 === Fix ssh key problem ===
 ssh-keygen -R ssh.iuk.one
