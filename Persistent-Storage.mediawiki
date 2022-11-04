@@ -1,0 +1,9 @@
+In order to have persistent storage available for the containers we use Amazon EFS.
+
+== Generate EFS ==
+
+
+== Populate EFS ==
+Since the EFS is constructed as a naked filesystem without compute resources, we need to use an S3 container as incoming area.
+
+
