@@ -24,6 +24,7 @@ Inside of directory <code>familyname/src</code>
 * Write up a <code>.dockerignore</code> if necessary
 * Write up a <code>buildspec.yml</code> file, describing the steps to be taken in the build process, see example
 
+
 == Step 4: Build Project ==
   ./build.sh *familyname*    # do this in the main directory, as before, not in the task directory
 This command
