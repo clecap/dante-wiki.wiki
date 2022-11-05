@@ -17,8 +17,12 @@ Needed for parsing the QWS command line responses.
 Directory ~/.aws contains a file config
   [default]
   region = eu-central-1
-Directory ~/.aws contains a file with the credentials
+
+Needed to have command line work reasonably
 
 == Installed json5conv ==
   npm install --global json5conv-cli
-* For more see: https://github.com/therealklanni/json5conv-cli
+
+For more see: https://github.com/therealklanni/json5conv-cli
+
+Needed so we can use json5 files (with comments) instead of json files in the aws toolchain.
