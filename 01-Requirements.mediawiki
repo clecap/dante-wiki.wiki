@@ -18,3 +18,7 @@ Directory ~/.aws contains a file config
   [default]
   region = eu-central-1
 Directory ~/.aws contains a file with the credentials
+
+== Installed json5conv ==
+  npm install --global json5conv-cli
+* For more see: https://github.com/therealklanni/json5conv-cli
