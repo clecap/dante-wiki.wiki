@@ -6,3 +6,12 @@ List subnets:
   aws ec2 describe-subnets
 
 
+== Subnets ==
+
+
+== Security Groups for Network Interfaces ==
+
+
+== Roles ==
+
+
