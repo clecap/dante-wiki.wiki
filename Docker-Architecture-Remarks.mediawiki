@@ -1,0 +1,29 @@
+
+We use the shell script entrypoint.sh as entrypoint to be called after startup.
+
+
+== Alpine ==
+When using alpine, apk --no-cache keeps the install files off the image and produces a smaller image.
+
+= Container Architecture Requirements =
+
+We want a seamless architecture which allows
+* fast, friction-free switching between a local deployment on docker desktop and a deployment on a cloud infrastructure, such as AWS
+
+We do not want to have 
+ https://stackoverflow.com/questions/31166068/docker-database-files-inside-or-outside-the-container
+
+
+= Persistence =
+Persistent data should be placed on a volume and not inside of the container.
+See: https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes
+
+= Consequences =
+* One container for Apache2/FPM
+* One container for Mysql/DB
+* One container for Latex
+
+Also: We can place the containers into different parts of the web. Some are local, some are remote, depending on architecture and machines and stuff.
+
+
+
