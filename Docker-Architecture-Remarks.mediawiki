@@ -15,6 +15,16 @@ We do not want to have
 
 
 = Persistence =
+== Database ==
+Database files should be placed into a volume that is made available to the database container.
+
+'''Reasons''':
+* Performance of container filesystem is bad.
+* The official containers of DB manufacturers do so. 
+* Reference: https://stackoverflow.com/questions/31166068/docker-database-files-inside-or-outside-the-container
+* Reference: https://stackoverflow.com/questions/18496940/how-to-deal-with-persistent-storage-e-g-databases-in-docker?rq=1
+
+== Other persistent data ==
 Persistent data should be placed on a volume and not inside of the container.
 See: https://docs.docker.com/storage/volumes/#backup-restore-or-migrate-data-volumes
 
