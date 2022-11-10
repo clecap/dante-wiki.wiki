@@ -2,9 +2,9 @@
 == Installed jq ==
   brew install jq
   apt-get install jq
-See https://stedolan.github.io/jq/download/
 
-Needed for parsing the QWS command line responses.
+'''Install:''' See https://stedolan.github.io/jq/download/
+'''Why:''' Needed for parsing the QWS command line responses.
 
 == Installed AWS command line tools ==
   cd
@@ -25,6 +25,6 @@ Needed to have command line work reasonably
 
 For more see: https://github.com/therealklanni/json5conv-cli
 
-Needed so we can use json5 files (with comments) instead of json files in the aws toolchain.
+'''Why:''' Needed so we can use json5 files (with comments) instead of json files in the aws toolchain.
 
-Hint: VSCodium has a language mode switch (see footer) where we can switch from JSON to JSONC (Json with comments) and then do not get the annoying syntax errors in the editor.
+'''Hint:''' VSCodium has a language mode switch (see footer) where we can switch from JSON to JSONC (Json with comments) and then do not get the annoying syntax errors in the editor.
