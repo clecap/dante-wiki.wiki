@@ -4,6 +4,7 @@
   apt-get install jq
 
 '''Install:''' See https://stedolan.github.io/jq/download/
+
 '''Why:''' Needed for parsing the QWS command line responses.
 
 == Installed AWS command line tools ==
