@@ -12,4 +12,4 @@
   ./listDefinitions.sh    familyname
 
 === Fix ssh key problem ===
-ssh-keygen -R ssh.iuk.one
+  ssh-keygen -R ssh.iuk.one
